@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Programmer Portfolio | Projects</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">portfolio</div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <section class="page-hero">
+            <div class="container">
+                <h1>Game <span>Projects</span></h1>
+                <p>A selection of games and demos I've worked on — gameplay, tools, and tech.</p>
+            </div>
+        </section>
+
+        <section class="container grid-3 projects-grid">
+            <article class="card project-card">
+                <h3>2D Platformer</h3>
+                <p>Side-scroller with custom movement, double jump, and level flow. Built in Unity with C#; focused on responsive controls and level design support.</p>
+                <p class="project-tags">Unity · C# · Gameplay</p>
+            </article>
+            <article class="card project-card">
+                <h3>Multiplayer Arena</h3>
+                <p>Top-down arena game with networked gameplay, matchmaking, and simple AI. Implemented replication and server-authoritative logic.</p>
+                <p class="project-tags">Unreal · C++ · Networking</p>
+            </article>
+            <article class="card project-card">
+                <h3>Custom Engine Demo</h3>
+                <p>Small game demo using a custom C++ engine: rendering, input, and basic physics. Built for learning and portfolio depth.</p>
+                <p class="project-tags">C++ · OpenGL · Engine</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span>Senthil. Game Programmer Portfolio.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
